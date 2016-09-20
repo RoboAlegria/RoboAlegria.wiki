@@ -49,3 +49,6 @@
 * Testes do robô já montado com esqueleto de MDF
 * Testes da interface de controle local e remota desenvolvida em html
 * Testes de interação entre jogos desenvolvidos em Android e o corpo do robô
+
+### 01/10/16 - One Day
+* Apresentação do projeto Robô da Alegria no One Day
