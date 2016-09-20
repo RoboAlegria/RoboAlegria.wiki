@@ -1,4 +1,4 @@
-#### 16/01/16 - 1ª Reunião (SESC Santos)
+### 16/01/16 - 1ª Reunião (SESC Santos)
 * Levantamento inicial dos requisitos
 * Definição do layout inicial do Robô
   * Robô do tamanho de um bicho de pelúcia
@@ -6,14 +6,14 @@
   * Cabeça demonstrando emoções
   * Um tablet no corpo do robô seria responsável pela interação com a criança e comandaria o robô
 
-#### 12/03/16 - 2ª Reunião (SESC Santos)
+### 12/03/16 - 2ª Reunião (SESC Santos)
 * Definição da parte de Hardware
   * Controle através de um Arduino Uno
   * Comunicação como tablet via: Módulo Bluetooth HC-05
   * Expressão facial através de matriz de LEDs: max7219 (2x, 1 para cada olho e 2x para a boca)
   * Movimentação dos braços através de servos (a definir modelo)
 
-#### 16/04/16 - 3ª Reunião (SESC Santos)
+### 16/04/16 - 3ª Reunião (SESC Santos)
 * Integração da face com o Arduino via Bluetooth
 * Matriz de Led da face feita, integração com os servos motores dos braços e comunicação via Bluetooth (HC-06) testados com sucesso
 * Definido como meta para 2016 que o Robô será usado como um "fantoche", recebendo informações (áudio, vídeo e controle da face e braços) de um programa desktop ou mobile via Wi-Fi para um tablet do robô que ira receber os comandos e enviar via Bluetooh para o Arduino.
