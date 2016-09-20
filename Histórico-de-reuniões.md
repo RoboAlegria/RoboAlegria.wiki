@@ -28,3 +28,17 @@
 * Shield utilizando wifi já confeccionado e testado
 * Esqueleto em acrílico montado com os braços, e utilizando 4 servos 9g SG-90
 * Tentativa de montagem da cabeça ao esqueleto fracassada
+
+20/08 - Reunião no Crie Aqui, às 14h
+* Instalação de base de MDF no do esqueleto em acrílico
+* Introdução às máquinas de impressão 3D e corte à laser
+* Decisão de fabricar um novo esqueleto em MDF cortado à laser
+
+27/08 - Reunião no Crie Aqui, às 14h
+* Corte e montagem das peças do esqueleto em MDF
+
+17/09/2016 - Reunião no SESC, às 14h
+* Impressão 3D de parte do braço do robô
+* Testes do robô montado com esqueleto de MDF
+* Testes da interface de controle local e remeta desenvolvida em html
+* Testes de interação entre jogos desenvolvidos em Android e o corpo do robô
