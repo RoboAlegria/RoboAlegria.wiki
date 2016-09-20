@@ -13,6 +13,9 @@
   * Expressão facial através de matriz de LEDs: max7219 (2x, 1 para cada olho e 2x para a boca)
   * Movimentação dos braços através de servos (a definir modelo)
 
+### 01/04/16 - Genuino Day (SESC Santos)
+* Apresentação do projeto no 1º Genuino Day de Santos
+
 ### 16/04/16 - 3ª Reunião (SESC Santos)
 * Integração da face com o Arduino via Bluetooth
 * Matriz de Led da face feita, integração com os servos motores dos braços e comunicação via Bluetooth (HC-06) testados com sucesso
